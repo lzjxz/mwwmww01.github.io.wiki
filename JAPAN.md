@@ -18,7 +18,23 @@
 
 注意事项：
 
-## 坐车：到了站台怎么坐
+## 坐车：到了火车站台怎么坐
+进站：
+
+1）一次性纸票：在黄色入口塞进去，从另一头拿出来
+
+2）交通卡：直接刷卡
+
+3）JRPASS：
+
+找站台：
+
+在换乘案内APP查到的页面，看线路号、方向、站台号
+
+ <img src="https://github.com/lzjxz/mwwmww01.github.io/assets/42692917/7c74fd1f-2ec1-4ca2-9e75-92f9487b696c" width = "300">
+
+
+看站台上屏幕显示的车次和方向
 
 ## 一共有几种火车
 
@@ -29,10 +45,9 @@
 ## 怎么买票合算
 ### 
 
-ICOCA介绍：https://www.westjr.co.jp/global/sc/howto/icoca/
-![](https://github.com/lzjxz/mwwmww01.github.io/blob/master/images/ICOCA.png)
+关西地区交通卡 ICOCA介绍：https://www.westjr.co.jp/global/sc/howto/icoca/
 
-西瓜卡介绍：
+关东 九州地区交通卡  西瓜卡介绍：
 
 # 住宿
 
