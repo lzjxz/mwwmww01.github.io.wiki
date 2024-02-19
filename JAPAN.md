@@ -27,6 +27,12 @@
 ### 私铁
 
 ## 怎么买票合算
+### 
+
+ICOCA介绍：https://www.westjr.co.jp/global/sc/howto/icoca/
+![](https://github.com/lzjxz/mwwmww01.github.io/blob/master/images/ICOCA.png)
+
+西瓜卡介绍：
 
 # 住宿
 
@@ -37,7 +43,7 @@
 3. 
 
 
-# 【重要】买保险
+# 买保险
 ## 怎么买
 
 ## 买了怎么用
